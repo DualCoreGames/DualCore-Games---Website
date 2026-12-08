@@ -351,7 +351,7 @@
     top: 0;
     bottom: 0;
     width: 2px;
-    background: linear-gradient(to bottom, transparent, var(--color-accent), var(--color-orange), transparent);
+    background: linear-gradient(to bottom, transparent, var(--color-accent), var(--core-art), transparent);
     transform: translateX(-50%);
   }
   .timeline-item {
@@ -390,16 +390,45 @@
     border: 1px solid rgba(255,255,255,0.05);
     padding: 2.5rem;
     border-radius: 12px;
-    transition: transform 0.3s ease, border-color 0.3s ease;
+    transition: transform 0.15s linear, opacity 0.15s linear, border-color 0.3s ease, box-shadow 0.3s ease;
+    transform: perspective(1200px) translateY(var(--lift, 0px)) translateZ(var(--tz, 0px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    opacity: var(--op, 1);
+    will-change: transform, opacity;
   }
+  .timeline-item:nth-child(odd) .timeline-content { transform-origin: right center; }
+  .timeline-item:nth-child(even) .timeline-content { transform-origin: left center; }
   .timeline-content:hover {
-    transform: translateY(-5px);
+    --lift: -5px;
     border-color: rgba(255,255,255,0.2);
+  }
+  .timeline-item.is-active .timeline-content {
+    border-color: rgba(0, 210, 255, 0.25);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5), 0 0 30px rgba(0, 210, 255, 0.08);
+  }
+  /* Bright line that fills as you scroll through the timeline */
+  .timeline-line::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, var(--color-accent), var(--core-art));
+    box-shadow: 0 0 12px rgba(0, 210, 255, 0.6);
+    transform-origin: top;
+    transform: scaleY(var(--fill, 0));
+  }
+  .timeline-dot { transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease; }
+  .timeline-item.is-active .timeline-dot {
+    background: var(--color-accent);
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.9);
+    transform: translateY(-50%) scale(1.2);
   }
   @media (max-width: 768px) {
     .timeline-line { left: 30px; }
     .timeline-item { width: 100%; left: 0 !important; padding: 2rem 1.5rem 2rem 5rem; text-align: left !important; }
     .timeline-dot { left: 20px !important; }
+    .timeline-item .timeline-content { transform-origin: left center !important; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .timeline-content { transform: none !important; opacity: 1 !important; }
   }
 
   /* Tech Stack CSS */
@@ -465,7 +494,7 @@
   <div class="container">
     <div style="text-align: center; margin-bottom: 4rem;">
       <h2 style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; margin-bottom: 1rem;">Our <span class="text-accent">Journey</span></h2>
-      <p class="text-muted" style="font-size: 1.15rem; max-width: 600px; margin: 0 auto;">From a small dedicated team to a scalable interactive studio.</p>
+      <p class="text-muted" style="font-size: 1.15rem; max-width: 600px; margin: 0 auto;">From two developers and a simple idea to a game on the Google Play Store.</p>
     </div>
     
     <div class="timeline-container">
@@ -474,27 +503,18 @@
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
-          <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">2020</div>
-          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Foundation & Early Prototypes</h3>
-          <p class="text-muted" style="line-height: 1.6; margin: 0;">DualCore Games was established with a singular vision: merging high-end engineering with artistic excellence. We began experimenting with custom architecture and C# optimizations.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
-          <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">2022</div>
-          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Scaling Up & First Commercial Release</h3>
-          <p class="text-muted" style="line-height: 1.6; margin: 0;">Expanded our team and finalized our first commercial titles, implementing robust multiplayer systems and modular art pipelines.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content">
           <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">2024</div>
-          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">VR/XR & Enterprise Partnerships</h3>
-          <p class="text-muted" style="line-height: 1.6; margin: 0;">Ventured into high-fidelity VR simulations, partnering with enterprise clients to deliver scalable immersive training and educational software.</p>
+          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">DualCore Games Begins</h3>
+          <p class="text-muted" style="line-height: 1.6; margin: 0;">Two developers with a shared passion for games set out to build something of their own. We spent the year shaping our first idea: a tower-defense auto-battler with its own art style and story.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">2025</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Building Reclairos</h3>
+          <p class="text-muted" style="line-height: 1.6; margin: 0;">Development of Reclairos: The Forgotten War began, a 2D tower-defense auto-battle game for Android and iOS. Six months in, it was playable. The next six months went into the world, art and story.</p>
         </div>
       </div>
 
@@ -502,12 +522,58 @@
         <div class="timeline-dot"></div>
         <div class="timeline-content">
           <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">2026</div>
-          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Reclairos & Next-Gen Systems</h3>
-          <p class="text-muted" style="line-height: 1.6; margin: 0;">Focused on our flagship original IP, Reclairos, while cementing our reputation as a premium co-development partner for global studios.</p>
+          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Reclairos on Google Play</h3>
+          <p class="text-muted" style="line-height: 1.6; margin: 0;">About a year and a half after we started, Reclairos: The Forgotten War launched on the Google Play Store, turning an idea into a game anyone can download and play.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="text-accent" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Now</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Our Next Game: Cross-Platform Multiplayer</h3>
+          <p class="text-muted" style="line-height: 1.6; margin: 0;">While Reclairos was in closed testing, we started a multiplayer game for mobile, PC and web. Its first version came together in about a month. We are now shaping its art and user interface.</p>
         </div>
       </div>
     </div>
   </div>
+  <script>
+    // 3D scroll effect: cards swing in from the timeline line as they reach the middle of the screen
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var container = document.querySelector('.timeline-container');
+      if (!container) return;
+      var line = container.querySelector('.timeline-line');
+      var items = [].slice.call(container.querySelectorAll('.timeline-item'));
+      var mobile = window.matchMedia('(max-width: 768px)');
+      var ticking = false;
+
+      function update() {
+        ticking = false;
+        var vh = window.innerHeight;
+        var mid = vh * 0.55;
+        var box = container.getBoundingClientRect();
+        line.style.setProperty('--fill', Math.min(1, Math.max(0, (mid - box.top) / box.height)).toFixed(3));
+
+        items.forEach(function (item, i) {
+          var card = item.querySelector('.timeline-content');
+          var r = item.getBoundingClientRect();
+          var d = Math.max(-1, Math.min(1, (r.top + r.height / 2 - mid) / (vh * 0.6))); // -1 above, 0 centred, 1 below
+          var a = Math.abs(d);
+          var side = mobile.matches ? 1 : (i % 2 === 0 ? -1 : 1); // left cards hinge right, right cards hinge left
+          card.style.setProperty('--ry', (side * a * 40).toFixed(2) + 'deg');
+          card.style.setProperty('--rx', (d * 12).toFixed(2) + 'deg');
+          card.style.setProperty('--tz', (-a * 160).toFixed(1) + 'px');
+          card.style.setProperty('--op', (1 - a * 0.75).toFixed(3));
+          item.classList.toggle('is-active', r.top + r.height / 2 < mid + 40);
+        });
+      }
+      function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+      document.addEventListener('scroll', onScroll, { passive: true, capture: true });
+      window.addEventListener('resize', onScroll);
+      update();
+    })();
+  </script>
 </section>
 
 <section class="section-padding" style="background-color: #05070a; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05); position: relative; overflow: hidden;">
