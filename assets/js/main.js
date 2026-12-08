@@ -782,3 +782,57 @@ document.addEventListener('DOMContentLoaded', () => {
     })();
 
 });
+
+// Site-wide constellation: a faint overlay that never repaints section backgrounds; skipped over hero sections
+(function () {
+    function start() {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var canvas = document.createElement('canvas');
+        canvas.setAttribute('aria-hidden', 'true');
+        canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:999;mix-blend-mode:screen;';
+        document.body.appendChild(canvas);
+        var ctx = canvas.getContext('2d');
+        var skip = '.hero, .cs-hero, .hero-cinematic, .rc-hero, .about-hero, section:has(#journey-bg)';
+        var w = 0, h = 0, dots = [];
+
+        function resize() {
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = window.innerWidth; h = window.innerHeight;
+            canvas.width = w * dpr; canvas.height = h * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            var n = Math.min(70, Math.round(w * h / 18000));
+            dots = [];
+            for (var i = 0; i < n; i++) dots.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.3, vy: (Math.random() - 0.5) * 0.3 });
+        }
+
+        function frame() {
+            ctx.clearRect(0, 0, w, h);
+            var max = 130;
+            for (var i = 0; i < dots.length; i++) {
+                var a = dots[i];
+                a.x = (a.x + a.vx + w) % w; a.y = (a.y + a.vy + h) % h;
+                for (var j = i + 1; j < dots.length; j++) {
+                    var b = dots[j], dx = a.x - b.x, dy = a.y - b.y, d = Math.sqrt(dx * dx + dy * dy);
+                    if (d < max) {
+                        ctx.strokeStyle = 'rgba(0, 210, 255, ' + (0.2 * (1 - d / max)).toFixed(3) + ')';
+                        ctx.lineWidth = 0.7;
+                        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+                    }
+                }
+            }
+            ctx.fillStyle = 'rgba(0, 210, 255, 0.6)';
+            for (var k = 0; k < dots.length; k++) { ctx.beginPath(); ctx.arc(dots[k].x, dots[k].y, 1.5, 0, Math.PI * 2); ctx.fill(); }
+            // cut out heroes (and the section that already has its own constellation)
+            document.querySelectorAll(skip).forEach(function (el) {
+                var r = el.getBoundingClientRect();
+                if (r.bottom > 0 && r.top < h) ctx.clearRect(r.left, r.top, r.width, r.height);
+            });
+            requestAnimationFrame(frame);
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+        frame();
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
