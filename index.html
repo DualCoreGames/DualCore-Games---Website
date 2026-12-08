@@ -256,7 +256,9 @@
       <div class="container">
         <div class="featured-project-dominant">
           <div class="featured-visual" style="border-radius: 12px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.5); aspect-ratio: 16/10; position: relative;">
-            <img alt="Reclairos Flagship Project" fetchpriority="high" src="reclairos/assets/reclairos-thumbnail.webp" width="629" height="393" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+            <!-- square logo: blurred copy fills the frame, sharp copy sits on top uncropped -->
+            <img alt="" aria-hidden="true" src="reclairos/assets/reclairos-icon.webp" width="512" height="512" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(28px) brightness(0.55); transform: scale(1.2);" />
+            <img alt="Reclairos: The Forgotten War" fetchpriority="high" src="reclairos/assets/reclairos-icon.webp" width="512" height="512" style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; aspect-ratio: 1; object-fit: contain; display: block;" />
             <div class="visual-overlay" style="position: absolute; inset: -1px; background: linear-gradient(to right, rgba(5,7,10,0.4), transparent); pointer-events: none;"></div>
           </div>
           <div class="featured-content">
