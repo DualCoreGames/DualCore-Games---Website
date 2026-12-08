@@ -530,7 +530,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const videoMap = {
             "mv": "d21uQWxkbDFGY2c=", // Mayaaverse
             "cp": "M3pBUHhvNlhWN2M=", // Crazy Planet
-            "rc": "WUttUHpkLUVDdDg=", // Reclairos
+            "rc": "S1J2WmU1eEhiZ1E=", // Reclairos
             "rr": "eDI3WnY2d2lDNXc=", // Room Raider
             "pg": "SjJNQXl5eFY1ejQ="  // Paapi Gudia
         };
