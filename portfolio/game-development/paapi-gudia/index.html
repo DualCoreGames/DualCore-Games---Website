@@ -199,6 +199,7 @@
     .trailer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; max-width: 1200px; margin: 4rem auto 0; text-align: left; }
     .trailer-grid .video-container { width: 100%; margin: 0; aspect-ratio: 16/9; background: #000; }
     .trailer-grid .video-facade { position: absolute; inset: 0; cursor: pointer; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; }
+    .trailer-grid .video-facade iframe { height: 100% !important; }
     .trailer-grid .play-button { width: 72px; height: 72px; background: rgba(0,210,255,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; color: #05070a; box-shadow: 0 0 30px rgba(0,210,255,0.4); transition: transform 0.2s ease; }
     .trailer-grid .video-facade:hover .play-button { transform: scale(1.08); }
     .trailer-card__title { font-size: 1.25rem; font-weight: 800; margin: 1.25rem 0 0.35rem; }
