@@ -532,7 +532,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "cp": "M3pBUHhvNlhWN2M=", // Crazy Planet
             "rc": "S1J2WmU1eEhiZ1E=", // Reclairos
             "rr": "eDI3WnY2d2lDNXc=", // Room Raider
-            "pg": "SjJNQXl5eFY1ejQ="  // Paapi Gudia
+            "pg": "SjJNQXl5eFY1ejQ=", // Paapi Gudia (VR)
+            "pgpc": "ZnFYQl9XZVNfc2M=" // Paapi Gudia (PC)
         };
 
         const getVid = (key) => atob(videoMap[key] || '');
