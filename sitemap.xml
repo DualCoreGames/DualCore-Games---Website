@@ -13,6 +13,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://dualcoregames.com/bharat-undead/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dualcoregames.com/portfolio/game-development/bharat-undead/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://dualcoregames.com/services/</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>weekly</changefreq>

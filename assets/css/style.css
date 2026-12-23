@@ -91,3 +91,16 @@
     height: 70px !important;
   }
 }
+
+/* Header links between tablet and full width: keep names on one line and the logo undistorted */
+@media (min-width: 1025px) {
+  .nav-link { white-space: nowrap; }
+  .logo { flex-shrink: 0; }
+}
+@media (min-width: 1025px) and (max-width: 1240px) {
+  .nav-menu { gap: 1.1rem; }
+  .nav-link { font-size: 0.82rem; }
+}
+@media (min-width: 1025px) and (max-width: 1130px) {
+  .nav-menu { gap: 0.8rem; }
+}
