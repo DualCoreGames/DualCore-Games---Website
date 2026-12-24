@@ -62,7 +62,7 @@
   }
 }
 .form-group select { appearance: none; -webkit-appearance: none; -moz-appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill="%23ffffff" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>'); background-repeat: no-repeat; background-position-x: 96%; background-position-y: center; }
-.form-group select option { background-color: var(--bg-card); color: var(--text-primary); }
+select option { background-color: #111; color: #fff; }
 
 /* Screen reader only utility */
 .sr-only {
@@ -103,4 +103,9 @@
 }
 @media (min-width: 1025px) and (max-width: 1130px) {
   .nav-menu { gap: 0.8rem; }
+}
+
+/* The phone rule "img { height: auto !important }" overrides the header logo's own 48px height; keep it at its normal size */
+@media (max-width: 768px) {
+  .logo img { width: 240px !important; }
 }
