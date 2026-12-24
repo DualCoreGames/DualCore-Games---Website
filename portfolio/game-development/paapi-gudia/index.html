@@ -196,6 +196,18 @@
     .video-section { padding: 10rem 0; background: #000; text-align: center; }
     .video-container { max-width: 1200px; margin: 4rem auto 0; position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
     .video-container video { width: 100%; display: block; }
+    .trailer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; max-width: 1200px; margin: 4rem auto 0; text-align: left; }
+    .trailer-grid .video-container { width: 100%; margin: 0; aspect-ratio: 16/9; background: #000; }
+    .trailer-grid .video-facade { position: absolute; inset: 0; cursor: pointer; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; }
+    .trailer-grid .video-facade iframe { height: 100% !important; }
+    .trailer-grid .play-button { width: 72px; height: 72px; background: rgba(0,210,255,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.75rem; color: #05070a; box-shadow: 0 0 30px rgba(0,210,255,0.4); transition: transform 0.2s ease; }
+    .trailer-grid .video-facade:hover .play-button { transform: scale(1.08); }
+    .trailer-card__title { font-size: 1.25rem; font-weight: 800; margin: 1.25rem 0 0.35rem; }
+    .trailer-card__text { font-size: 0.95rem; color: var(--color-text-muted); margin: 0; }
+    @media (max-width: 768px) {
+      .video-section { padding: 5rem 0; }
+      .trailer-grid { grid-template-columns: 1fr; gap: 3rem; margin-top: 3rem; }
+    }
 
     /* Gallery Grid */
     .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem; }
@@ -617,6 +629,35 @@
 
   
 
+    <!-- ═══ VIDEO TRAILER SECTION ═══ -->
+    <section class="video-section">
+      <div class="container">
+        <span class="hero-label">Official Trailers</span>
+        <h2 style="font-size: clamp(2.2rem, 6vw, 3rem); font-weight: 900; margin-bottom: 1rem;">Witness the Terror</h2>
+        <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Watch Paapi Gudia on PC and in VR.</p>
+        <div class="trailer-grid">
+          <div class="trailer-card">
+            <div class="video-container">
+              <div class="video-facade" data-video="pgpc" title="Play the PC trailer" style="background-image: url('assets/paapi-gudia-trailer-pc.webp');">
+                <div class="play-button">▶</div>
+              </div>
+            </div>
+            <h3 class="trailer-card__title">PC Trailer</h3>
+            <p class="trailer-card__text">The Windows PC version.</p>
+          </div>
+          <div class="trailer-card">
+            <div class="video-container">
+              <div class="video-facade" data-video="pg" title="Play the VR trailer" style="background-image: url('assets/paapi-gudia-trailer-vr.webp');">
+                <div class="play-button">▶</div>
+              </div>
+            </div>
+            <h3 class="trailer-card__title">VR Trailer</h3>
+            <p class="trailer-card__text">The VR version for Meta Quest.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ PROJECT STRIP ═══ -->
     <section style="background: #080808; padding: 2rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
       <div class="container">
@@ -703,26 +744,6 @@
                 <p style="font-size: 0.85rem; margin: 0;">Direct encounters with the Paapi Gudia doll featuring erratic, unpredictable behavior.</p>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ VIDEO TRAILER SECTION ═══ -->
-    <section class="video-section">
-      <div class="container">
-        <span class="hero-label">Gameplay Walkthrough</span>
-        <h2 style="font-size: 3rem; font-weight: 900; margin-bottom: 1rem;">Witness the Terror</h2>
-        <p class="text-muted" style="max-width: 600px; margin: 0 auto;">A look at the cross-platform rendering and immersive VR combat mechanics.</p>
-        <div class="video-container" style="position: relative;">
-          <div class="video-facade" data-video="pg" style="position: absolute; inset: 0; cursor: pointer; background-image: url('assets/Gameplayscrenshot3.webp'); background-size: cover; background-position: center; display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center; justify-content: center;">
-            <div class="play-button" style="width: 80px; height: 80px; background: rgba(0,210,255,0.9); border-radius: 50%; display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center; justify-content: center; font-size: 2rem; color: #05070a; box-shadow: 0 0 30px rgba(0,210,255,0.4); transition: transform 0.2s ease, background 0.2s ease;">▶</div>
           </div>
         </div>
       </div>
@@ -1085,7 +1106,7 @@
   </footer>
 
   
-  <script defer="" src="../../../assets/js/main.js"></script>
+  <script defer="" src="../../../assets/js/main.js?v=20261223"></script>
 
   <script>
     window.switchTab = function(tabName) {
