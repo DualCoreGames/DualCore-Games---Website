@@ -33,25 +33,24 @@
 
   <!-- SEO -->
   <meta content="Bharat Undead | Co-op Zombie Shooter" property="og:title"/>
-  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile, in development at DualCore Games. Up to four players fight through Mumbai and Lucknow after an outbreak." property="og:description"/>
+  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile from DualCore Games. Join the private beta. Up to four players fight through Mumbai and Lucknow after an outbreak." property="og:description"/>
   <meta content="website" property="og:type"/>
   <meta content="https://dualcoregames.com/bharat-undead/" property="og:url"/>
-  <!-- PLACEHOLDER: studio-wide share image. When the key art is ready, point og:image at https://dualcoregames.com/bharat-undead/assets/bharat-undead-thumbnail.webp -->
-  <meta content="https://dualcoregames.com/assets/images/social-preview.webp" property="og:image" />
+  <meta content="https://dualcoregames.com/bharat-undead/assets/bharat-undead-social.jpg" property="og:image" />
   <meta content="summary_large_image" name="twitter:card"/>
   <meta content="Bharat Undead | Co-op Zombie Shooter" name="twitter:title"/>
-  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile, in development at DualCore Games. Up to four players fight through Mumbai and Lucknow after an outbreak." name="twitter:description"/>
+  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile from DualCore Games. Join the private beta. Up to four players fight through Mumbai and Lucknow after an outbreak." name="twitter:description"/>
   <meta name="theme-color" content="#00d2ff">
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>Bharat Undead | Co-op Zombie Shooter | DualCore Games</title>
-  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile, in development at DualCore Games. Up to four players fight through Mumbai and Lucknow after an outbreak." name="description" />
+  <meta content="Bharat Undead is a co-op zombie shooter for PC and mobile from DualCore Games. Join the private beta. Up to four players fight through Mumbai and Lucknow after an outbreak." name="description" />
   <link href="https://dualcoregames.com/bharat-undead/" rel="canonical" />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" rel="preload" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" /></noscript>
-  <link rel="preload" as="image" href="assets/bharat-undead-hero-mobile.webp" media="(max-width: 768px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/bharat-undead-hero.webp" media="(min-width: 769px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/bharat-undead-hero-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/bharat-undead-hero.webp" media="(min-width: 601px)" fetchpriority="high">
   <link href="../assets/css/style.css" rel="stylesheet">
   <link href="assets/bharat-undead.css" rel="stylesheet">
   <link href="../assets/images/dualcore-icon.svg" rel="icon" type="image/svg+xml" />
@@ -120,20 +119,19 @@
 
     <!-- ═══ HERO ═══ -->
     <section class="rc-hero">
-      <!-- PLACEHOLDER: replace bharat-undead/assets/bharat-undead-hero.webp and bharat-undead-hero-mobile.webp (keep the file names) -->
-      <picture>
-        <source srcset="assets/bharat-undead-hero-mobile.webp" media="(max-width: 768px)" type="image/webp">
-        <img class="rc-hero__bg" src="assets/bharat-undead-hero.webp" alt="Bharat Undead key art" width="2560" height="1440" fetchpriority="high" decoding="async">
-      </picture>
-      <div class="rc-hero__overlay"></div>
-      <div class="rc-hero__top"><span class="rc-label">Original IP &mdash; In Development</span></div>
       <h1 class="sr-only">Bharat Undead: a co-op zombie shooter set in Indian cities</h1>
+      <!-- The key art already carries the logo, so nothing covers it -->
+      <div class="rc-hero__art">
+        <picture>
+          <source srcset="assets/bharat-undead-hero-mobile.webp" media="(max-width: 600px)" type="image/webp" width="941" height="1672">
+          <img src="assets/bharat-undead-hero.webp" alt="Bharat Undead key art: the five characters stand in front of the Unknown and a running horde, with the Clock Tower behind them" width="1672" height="941" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
       <div class="rc-hero__inner">
-        <!-- PLACEHOLDER: replace bharat-undead/assets/bharat-undead-logo.webp (keep the file name) -->
-        <img class="bu-hero__logo" src="assets/bharat-undead-logo.webp" alt="Bharat Undead logo" width="1200" height="360" />
-        <p class="rc-hero__desc">A co-op zombie shooter set in Indian cities, in development for PC and mobile. Up to four players, each a different character, fight through market lanes, a dark hospital and an abandoned factory while a Horde Director decides when to strike.</p>
+        <span class="rc-label">Original IP &mdash; Private Beta</span>
+        <p class="rc-hero__desc">A co-op zombie shooter set in Indian cities, for PC and mobile. Up to four players, each a different character, fight through market lanes, a dark hospital and an abandoned factory while a Horde Director decides when to strike.</p>
         <div class="bu-btns">
-          <a class="btn btn-primary" href="#trailer">Explore the Game</a>
+          <a class="btn btn-primary" href="#beta-form">Join Private Beta</a>
           <a class="btn bu-discord" href="https://discord.gg/PRQCGncuHW" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg> Join Discord</a>
         </div>
       </div>
@@ -175,11 +173,11 @@
         <p class="rc-section__sub">Fight through the city. Survive the horde. Upgrade.</p>
         <!-- PLACEHOLDER: trailer. When the video is on YouTube:
              1. In assets/js/main.js, add "bu": "<base64 of the YouTube video ID>" to videoMap.
-             2. Replace bharat-undead/assets/bharat-undead-trailer-thumbnail.webp (keep the file name).
-             3. Copy the .video-facade div (with its play button) from reclairos/index.html in place of the <img> below,
-                set data-video="bu" and point its background-image at the new thumbnail. -->
-        <div class="bu-trailer">
-          <img loading="lazy" src="assets/bharat-undead-trailer-thumbnail.webp" alt="Bharat Undead trailer placeholder" width="1920" height="1080" />
+             2. Copy the .video-facade div (with its play button) from reclairos/index.html in place of the
+                <img> and <p> below, set data-video="bu" and point its background-image at the trailer still. -->
+        <div class="bu-trailer bu-trailer--soon">
+          <img loading="lazy" src="assets/bharat-undead-hero.webp" alt="" width="1672" height="941" />
+          <p>Trailer Coming Soon</p>
         </div>
       </div>
     </section>
@@ -192,35 +190,30 @@
         <p class="rc-section__sub">Every character changes what the squad can do, and no two players share one, so choosing a team is the first decision of a match.</p>
         <div class="rc-roster__grid">
           <div class="rc-roster-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/character-zoya.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/character-zoya.webp" alt="Zoya, Turret Specialist" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Zoya</h3>
             <p class="rc-roster-card__role">Turret Specialist</p>
             <p class="rc-roster-card__desc">Places turrets that hold a street while the squad moves.</p>
           </div>
           <div class="rc-roster-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/character-dr-shakeel.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/character-dr-shakeel.webp" alt="Dr. Shakeel, Field Medic" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Dr. Shakeel</h3>
             <p class="rc-roster-card__role">Field Medic</p>
             <p class="rc-roster-card__desc">A healing station and drones keep the squad standing in long fights.</p>
           </div>
           <div class="rc-roster-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/character-pahelwan-sahab.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/character-pahelwan-sahab.webp" alt="Pahelwan Sahab, Heavy Tank" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Pahelwan Sahab</h3>
             <p class="rc-roster-card__role">Heavy Tank</p>
             <p class="rc-roster-card__desc">Tackles, ground slams and a rage mode break up a crowd.</p>
           </div>
           <div class="rc-roster-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/character-dhurendar-singh.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/character-dhurendar-singh.webp" alt="Dhurendar Singh, Assault Specialist" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Dhurendar Singh</h3>
             <p class="rc-roster-card__role">Assault Specialist</p>
             <p class="rc-roster-card__desc">Grenades and a mini gun clear dense groups.</p>
           </div>
           <div class="rc-roster-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/character-aditi.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/character-aditi.webp" alt="Aditi, Robot Handler" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Aditi</h3>
             <p class="rc-roster-card__role">Robot Handler</p>
@@ -238,7 +231,6 @@
         <p class="rc-section__sub">Each map asks the squad to play differently.</p>
         <div class="bu-grid-3">
           <div class="bu-panel">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/map-girangaon-run.webp (keep the file name) -->
             <img loading="lazy" src="assets/map-girangaon-run.webp" alt="Girangaon Run, Mumbai" width="1600" height="900" />
             <div class="bu-panel__body">
               <span class="bu-tag">Classic</span>
@@ -247,7 +239,6 @@
             </div>
           </div>
           <div class="bu-panel">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/map-city-general-hospital.webp (keep the file name) -->
             <img loading="lazy" src="assets/map-city-general-hospital.webp" alt="City General Hospital, Mumbai" width="1600" height="900" />
             <div class="bu-panel__body">
               <span class="bu-tag">Survival</span>
@@ -256,7 +247,6 @@
             </div>
           </div>
           <div class="bu-panel">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/map-hussainabad.webp (keep the file name) -->
             <img loading="lazy" src="assets/map-hussainabad.webp" alt="Hussainabad, Lucknow" width="1600" height="900" />
             <div class="bu-panel__body">
               <span class="bu-tag">Classic</span>
@@ -313,7 +303,6 @@
         <p class="rc-section__sub">Each special enemy breaks a habit the ordinary horde teaches.</p>
         <div class="rc-roster__grid">
           <div class="rc-roster-card rc-enemy-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/enemy-ordinary-zombies.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/enemy-ordinary-zombies.webp" alt="Ordinary Zombies" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Ordinary Zombies</h3>
             <p class="rc-roster-card__role">The horde</p>
@@ -321,7 +310,6 @@
             <p class="rc-roster-card__counter"><strong>How to beat it</strong> Keep moving, aim for the head.</p>
           </div>
           <div class="rc-roster-card rc-enemy-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/enemy-fat-uncle.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/enemy-fat-uncle.webp" alt="Fat Uncle" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Fat Uncle</h3>
             <p class="rc-roster-card__role">Special</p>
@@ -329,7 +317,6 @@
             <p class="rc-roster-card__counter"><strong>How to beat it</strong> Focus fire and keep your distance.</p>
           </div>
           <div class="rc-roster-card rc-enemy-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/enemy-tanker.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/enemy-tanker.webp" alt="Tanker" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Tanker</h3>
             <p class="rc-roster-card__role">Special</p>
@@ -337,7 +324,6 @@
             <p class="rc-roster-card__counter"><strong>How to beat it</strong> Side-step the rock or shoot it apart.</p>
           </div>
           <div class="rc-roster-card rc-enemy-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/enemy-avoider.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/enemy-avoider.webp" alt="Avoider" width="800" height="1000" />
             <h3 class="rc-roster-card__title">Avoider</h3>
             <p class="rc-roster-card__role">Special</p>
@@ -345,7 +331,6 @@
             <p class="rc-roster-card__counter"><strong>How to beat it</strong> Walk past quietly.</p>
           </div>
           <div class="rc-roster-card rc-enemy-card">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/enemy-the-unknown.webp (keep the file name) -->
             <img class="rc-roster-card__img" loading="lazy" src="assets/enemy-the-unknown.webp" alt="The Unknown" width="800" height="1000" />
             <h3 class="rc-roster-card__title">The Unknown</h3>
             <p class="rc-roster-card__role">Boss</p>
@@ -361,35 +346,29 @@
       <div class="container">
         <span class="rc-section__eyebrow">In the Game</span>
         <h2 class="rc-section__title" style="margin-bottom: 3.5rem;">Screenshots</h2>
-        <div class="bu-grid-3">
+        <div class="bu-grid-2">
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-01.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-01.webp" alt="The Unknown roars from the Clock Tower in Hussainabad, Lucknow" width="1920" height="1080" />
+            <a href="assets/screenshot-01.webp" target="_blank" rel="noopener" aria-label="Open full size: The Unknown roars from the Clock Tower in Hussainabad, Lucknow"><img loading="lazy" src="assets/screenshot-01.webp" alt="The Unknown roars from the Clock Tower in Hussainabad, Lucknow" width="1920" height="1080" /></a>
             <figcaption>The Unknown roars from the Clock Tower in Hussainabad, Lucknow</figcaption>
           </figure>
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-02.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-02.webp" alt="The opening street of Girangaon Run, Mumbai" width="1920" height="1080" />
+            <a href="assets/screenshot-02.webp" target="_blank" rel="noopener" aria-label="Open full size: The opening street of Girangaon Run, Mumbai"><img loading="lazy" src="assets/screenshot-02.webp" alt="The opening street of Girangaon Run, Mumbai" width="1920" height="1080" /></a>
             <figcaption>The opening street of Girangaon Run, Mumbai</figcaption>
           </figure>
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-03.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-03.webp" alt="The dead shutter in the factory, and the search for three petrol cans" width="1920" height="1080" />
+            <a href="assets/screenshot-03.webp" target="_blank" rel="noopener" aria-label="Open full size: The dead shutter in the factory, and the search for three petrol cans"><img loading="lazy" src="assets/screenshot-03.webp" alt="The dead shutter in the factory, and the search for three petrol cans" width="1920" height="1080" /></a>
             <figcaption>The dead shutter in the factory, and the search for three petrol cans</figcaption>
           </figure>
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-04.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-04.webp" alt="The character select screen" width="1920" height="1080" />
+            <a href="assets/screenshot-04.webp" target="_blank" rel="noopener" aria-label="Open full size: The character select screen"><img loading="lazy" src="assets/screenshot-04.webp" alt="The character select screen" width="1920" height="1080" /></a>
             <figcaption>The character select screen</figcaption>
           </figure>
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-05.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-05.webp" alt="Holding the barricades at City General Hospital" width="1920" height="1080" />
+            <a href="assets/screenshot-05.webp" target="_blank" rel="noopener" aria-label="Open full size: Holding the barricades at City General Hospital"><img loading="lazy" src="assets/screenshot-05.webp" alt="Holding the barricades at City General Hospital" width="1920" height="1080" /></a>
             <figcaption>Holding the barricades at City General Hospital</figcaption>
           </figure>
           <figure class="bu-figure">
-            <!-- PLACEHOLDER: replace bharat-undead/assets/screenshot-06.webp (keep the file name) -->
-            <img loading="lazy" src="assets/screenshot-06.webp" alt="A horde attack, with the danger meter on screen" width="1920" height="1080" />
+            <a href="assets/screenshot-06.webp" target="_blank" rel="noopener" aria-label="Open full size: A horde attack, with the danger meter on screen"><img loading="lazy" src="assets/screenshot-06.webp" alt="A horde attack, with the danger meter on screen" width="1920" height="1080" /></a>
             <figcaption>A horde attack, with the danger meter on screen</figcaption>
           </figure>
         </div>
@@ -459,6 +438,76 @@
         </div>
       </div>
     </section>
+
+    <!-- ═══ PRIVATE BETA FORM ═══
+         Uses its own Google Apps Script, separate from Reclairos, so players get the Bharat Undead email.
+         Sheet and script: "Bharat Undead Beta Sign-ups" in the DualCore Google account. -->
+    <section class="bu-beta" id="beta-form">
+      <div class="container">
+        <div class="bu-beta__head">
+          <span class="rc-label">Private Beta</span>
+          <h2>Join the Bharat Undead Private Beta</h2>
+          <p>Enter your details and we&rsquo;ll email you about the private beta.</p>
+        </div>
+        <div class="bu-beta__done" id="buBetaSuccess" role="status" tabindex="-1" hidden>
+          <h3>Thanks for signing up.</h3>
+          <p>We&rsquo;ll email you about the Bharat Undead private beta.</p>
+        </div>
+        <form action="https://script.google.com/macros/s/AKfycbzlkAkugFHFrqnPxpwjnyZkd9lIsQoB1YC8BXMYB2ePXuRUf2oENPau6xutE8g4Y7FJTg/exec" method="POST" class="bu-beta__form" id="bharatUndeadBetaForm">
+          <div style="display: none;" aria-hidden="true">
+            <input type="text" name="honeypot_field" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="project" value="Bharat Undead Private Beta">
+          <input type="hidden" name="source_page" value="Bharat Undead Beta Waitlist">
+          <div class="form-group">
+            <label for="bu-name">Full Name</label>
+            <input id="bu-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="bu-email">Email Address</label>
+            <input id="bu-email" name="email" type="email" placeholder="email@example.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="bu-platform">Preferred Platform</label>
+            <select id="bu-platform" name="platform" required>
+              <option value="">Select your platform</option>
+              <option value="PC">PC</option>
+              <option value="Mobile">Mobile</option>
+              <option value="Both">Both (PC &amp; mobile)</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Join Private Beta</button>
+          <p class="bu-beta__note">By joining, you agree to our <a href="../privacy-policy/">Privacy Policy</a>.</p>
+        </form>
+      </div>
+    </section>
+    <script>
+      document.getElementById('bharatUndeadBetaForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const form = this;
+        const button = form.querySelector('button[type="submit"]');
+        const done = document.getElementById('buBetaSuccess');
+        if (form.elements.honeypot_field.value) return;
+        const endpoint = form.getAttribute('action');
+        if (!endpoint) { alert('Sign-ups are not open yet. Please check back soon.'); return; }
+        button.disabled = true;
+        button.textContent = 'Sending...';
+        fetch(endpoint, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+          .then(() => {
+            if (window.dataLayer) {
+              window.dataLayer.push({ event: 'beta_signup', form_id: form.id, form_type: 'B2C', source_page: window.location.pathname });
+            }
+            form.hidden = true;
+            done.hidden = false;
+            done.focus();
+          })
+          .catch(() => {
+            button.disabled = false;
+            button.textContent = 'Join Private Beta';
+            alert('Something went wrong. Please try again.');
+          });
+      });
+    </script>
 
     <!-- ═══ CASE STUDY CTA ═══ -->
     <section class="cs-cta">

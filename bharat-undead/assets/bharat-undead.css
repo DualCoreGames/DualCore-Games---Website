@@ -9,15 +9,15 @@
 .mega-tab:hover { color: rgba(255,255,255,0.85); }
 .mega-tab.active { color: #00d2ff; border-bottom-color: #00d2ff; }
 
-/* ── Hero ── */
-.rc-hero { position: relative; min-height: calc(100svh - 125px); max-height: 1080px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; overflow: hidden; background: #080808; }
-.rc-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; opacity: 0.82; display: block; }
-.rc-hero__overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,8,8,0.15) 0%, rgba(8,8,8,0) 30%, rgba(8,8,8,0) 48%, rgba(8,8,8,0.55) 65%, rgba(8,8,8,0.88) 80%, #080808 100%); }
-.rc-hero__top { position: absolute; top: 2rem; left: 0; width: 100%; text-align: center; padding: 0 1rem; z-index: 3; }
+/* ── Hero: whole key art, blended into the page at its edges, copy underneath ── */
+.rc-hero { background: #080808; overflow: hidden; }
+.rc-hero__art { position: relative; overflow: hidden; height: min(56.28vw, calc(100svh - 415px)); min-height: min(56.28vw, 420px); }
+.rc-hero__art::before { content: ''; position: absolute; inset: -40px; background: url('bharat-undead-hero.webp') center / cover; filter: blur(28px) brightness(0.5); }
+.rc-hero__art img { position: relative; display: block; width: auto; max-width: 100%; height: 100%; aspect-ratio: 1672 / 941; margin: 0 auto; -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent); }
+.rc-hero__art::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 8%; background: linear-gradient(to bottom, rgba(8,8,8,0), #080808); }
 .rc-label { display: inline-block; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.25em; text-transform: uppercase; color: #00D1FF; border: 1px solid rgba(0,209,255,0.55); padding: 0.4rem 1.2rem; border-radius: 100px; background: rgba(8,8,8,0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.rc-hero__inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 2rem 3.5rem; width: 100%; margin-top: auto; }
-.bu-hero__logo { width: 100%; max-width: 420px; height: auto; margin-bottom: 1.25rem; filter: drop-shadow(0 8px 32px rgba(0,0,0,0.8)); }
-.rc-hero__desc { font-size: 1rem; line-height: 1.8; max-width: 620px; margin: 0 auto 1.5rem; color: rgba(255,255,255,0.85); text-shadow: 0 1px 6px rgba(0,0,0,0.8); }
+.rc-hero__inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1rem 2rem 2.5rem; }
+.rc-hero__desc { font-size: 1rem; line-height: 1.7; max-width: 860px; margin: 1rem auto 1.25rem; color: rgba(255,255,255,0.85); }
 .bu-btns { display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap; }
 .bu-btns .btn { padding: 1.1rem 2.25rem; font-size: 0.95rem; }
 .bu-discord { background: #5865F2; color: #fff; gap: 0.75rem; }
@@ -53,7 +53,11 @@
 .bu-trailer { max-width: 900px; margin: 0 auto; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.7); border: 1px solid rgba(255,255,255,0.05); position: relative; background: #000; aspect-ratio: 16/9; }
 .bu-trailer img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
+.bu-trailer--soon img { filter: blur(5px) brightness(0.4); transform: scale(1.03); }
+.bu-trailer--soon p { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; margin: 0; font-size: clamp(1.1rem, 3vw, 1.75rem); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+
 /* ── Maps and screenshots ── */
+.bu-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
 .bu-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .bu-panel { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07); border-radius: 14px; overflow: hidden; }
 .bu-panel img, .bu-figure img { width: 100%; height: auto; display: block; }
@@ -214,6 +218,21 @@
 .cs-takeaway h3 { margin: 0 0 0.6rem; font-size: 1.05rem; font-weight: 700; }
 .cs-takeaway p { font-size: 0.93rem; color: var(--color-text-muted); line-height: 1.7; margin: 0; max-width: 760px; }
 
+/* ── Private beta form ── */
+.bu-beta { background: #080808; border-top: 1px solid rgba(255,255,255,0.05); padding: 8rem 0; }
+.bu-beta .container { max-width: 600px; }
+.bu-beta__head { text-align: center; margin-bottom: 3rem; }
+.bu-beta__head h2 { font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 900; letter-spacing: -0.02em; margin: 1.5rem 0 1rem; }
+.bu-beta__head p { color: var(--color-text-muted); margin: 0; }
+.bu-beta__form input, .bu-beta__form select { width: 100%; padding: 0.9rem 1rem; background-color: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-primary); font-size: 1rem; }
+.bu-beta__form option { background: #111; color: #fff; }
+.bu-beta__form .btn { width: 100%; }
+.bu-beta__note { font-size: 0.8rem; color: rgba(255,255,255,0.6); text-align: center; margin: 1.5rem 0 0; }
+.bu-beta__note a { color: var(--color-accent); }
+.bu-beta__done { border: 1px solid rgba(0,209,255,0.2); background: rgba(0,209,255,0.05); border-radius: 12px; padding: 3rem 2rem; text-align: center; outline: none; }
+.bu-beta__done h3 { color: #00d1ff; font-size: 1.5rem; margin-bottom: 1rem; }
+.bu-beta__done p { margin: 0; color: #fff; }
+
 /* ── Responsive ── */
 @media (max-width: 1100px) {
   .rc-roster__grid, .rc-snapshot__grid, .rc-flow-schematic { grid-template-columns: repeat(3, 1fr); }
@@ -226,11 +245,7 @@
 @media (max-width: 768px) {
   .mega-tabs { padding: 0; }
   .mega-tab { flex: 1; padding: 1rem 0.5rem; font-size: 0.7rem; letter-spacing: 0.06em; }
-  .rc-hero { min-height: 100svh; max-height: none; }
-  .rc-hero__inner { padding: 0 1.5rem 4rem; }
-  .rc-hero__overlay { background: linear-gradient(to bottom, rgba(8,8,8,0.15) 0%, rgba(8,8,8,0) 18%, rgba(8,8,8,0) 42%, rgba(8,8,8,0.65) 62%, rgba(8,8,8,0.95) 78%, #080808 88%); }
   .rc-label, .cs-label { letter-spacing: 0.12em; }
-  .bu-hero__logo { max-width: 300px; }
   .rc-section, .cs-section, .cs-cta { padding: 5rem 0; }
   .rc-roster__grid, .rc-snapshot__grid, .cs-meta-grid, .bu-discovery__grid { grid-template-columns: repeat(2, 1fr); }
   .cs-hero { padding: 4rem 0 3rem; }
@@ -245,6 +260,14 @@
   .bu-steps .bu-box:not(:last-child)::after { content: '\2193'; right: 50%; top: auto; bottom: -1.65rem; transform: translateX(50%); }
   .bu-chart .plot { display: none; }
   .bu-chart th:first-child { white-space: normal; width: 100%; }
+}
+@media (max-width: 600px) {
+  .rc-hero__art { height: auto; min-height: 0; aspect-ratio: 941 / 1672; }
+  .rc-hero__art::before { display: none; }
+  .rc-hero__art img { width: 100%; height: auto; aspect-ratio: 941 / 1672; -webkit-mask-image: none; mask-image: none; }
+  .rc-hero__art::after { height: 17%; }
+  .rc-hero__inner { margin-top: -24vw; padding: 0 1.5rem 3.5rem; }
+  .bu-grid-2 { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .rc-roster__grid, .cs-arch-grid, .bu-grid-3, .rc-flow-schematic, .rc-flow-schematic--3, .bu-discovery__grid { grid-template-columns: 1fr; }
