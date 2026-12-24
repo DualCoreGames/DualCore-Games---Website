@@ -225,7 +225,7 @@
 .bu-beta__head h2 { font-size: clamp(1.8rem, 5vw, 2.5rem); font-weight: 900; letter-spacing: -0.02em; margin: 1.5rem 0 1rem; }
 .bu-beta__head p { color: var(--color-text-muted); margin: 0; }
 .bu-beta__form input, .bu-beta__form select { width: 100%; padding: 0.9rem 1rem; background-color: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-sm); color: #fff; font-family: var(--font-primary); font-size: 1rem; }
-.bu-beta__form option { background: #111; color: #fff; }
+.bu-beta__form .form-group select option { background-color: #111; color: #fff; }
 .bu-beta__form .btn { width: 100%; }
 .bu-beta__note { font-size: 0.8rem; color: rgba(255,255,255,0.6); text-align: center; margin: 1.5rem 0 0; }
 .bu-beta__note a { color: var(--color-accent); }
