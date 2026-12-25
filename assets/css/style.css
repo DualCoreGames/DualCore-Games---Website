@@ -29,6 +29,9 @@
   /* General image/media containment */
   img, video, iframe, embed, object {
     max-width: 100% !important;
+  }
+  /* Not iframes: they have no natural height, so auto shrinks players to 150px */
+  img, video, embed, object {
     height: auto !important;
   }
 }
